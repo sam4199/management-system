@@ -1,0 +1,28 @@
+name: my_first_app
+description: A new Flutter project.
+version: 1.0.0+1
+
+# This environment block is what fixes that specific terminal error
+environment:
+  sdk: '^3.11.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  crypto: ^3.0.3
+  provider: ^6.1.1
+  
+  # Blank versions so Flutter fetches the newest Wasm-compatible ones
+  firebase_core: 
+  firebase_auth: 
+  cloud_firestore: 
+  google_sign_in: 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
